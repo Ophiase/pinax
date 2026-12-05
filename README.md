@@ -13,8 +13,8 @@ The standard is its own first pinax: read
 
 ## The plugin
 
-Obsidian refuses a relative link that leaves the vault. The Pinax plugin
-opens it instead:
+Obsidian refuses a relative link that leaves the vault. **Pinakes**, the
+Pinax plugin, opens it instead:
 
 ```markdown
 [my-project](../external/my-project/README.md)
@@ -64,4 +64,7 @@ just install-plugin
 [Apache 2.0](LICENSE)
 
 Formerly **Ganglion**, renamed as **Pinax** so that, next to the author's
-medical projects, it does not read as anatomy.
+medical projects, it does not read as anatomy. The plugin goes by
+**Pinakes**, the plural of *pinax* and the name of Callimachus's catalogue
+of the Library of Alexandria: the id `pinax` was taken in Obsidian's
+community plugins.

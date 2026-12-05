@@ -1,8 +1,8 @@
 # Changelog
 
-Each release of the Pinax plugin, newest first. `just release` refuses a
-version without its section here, and the GitHub release takes its notes
-from it.
+Each release of Pinakes, the Pinax plugin, newest first. `just release`
+refuses a version without its section here, and the GitHub release takes
+its notes from it.
 
 ## Unreleased
 

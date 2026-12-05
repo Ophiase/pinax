@@ -1,5 +1,5 @@
-// Pinax: open the relative links that leave the vault, index nothing; and,
-// on demand, the pinakes the vault tracks. ◉
+// Pinakes, the Pinax plugin: open the relative links that leave the vault,
+// index nothing; and, on demand, the pinakes the vault tracks. ◉
 import {
   type App,
   type Editor,
@@ -36,7 +36,7 @@ const COMMANDS: readonly Command[] = [
   },
 ];
 
-export default class Pinax extends Plugin {
+export default class PinakesPlugin extends Plugin {
   override onload() {
     const adapter = this.app.vault.adapter;
     if (!(adapter instanceof FileSystemAdapter)) {

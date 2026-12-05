@@ -1,6 +1,6 @@
 {
-  "id": "pinax",
-  "name": "Pinax",
+  "id": "pinakes",
+  "name": "Pinakes",
   "version": "0.1.0",
   "minAppVersion": "1.14.0",
   "description": "Open relative markdown links that point outside the vault, without indexing them.",

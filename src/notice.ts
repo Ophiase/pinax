@@ -1,7 +1,7 @@
 import { Notice } from "obsidian";
 
 export function say(message: string): void {
-  new Notice(`Pinax: ${message}`);
+  new Notice(`Pinakes: ${message}`);
 }
 
 function messageOf(error: unknown): string {

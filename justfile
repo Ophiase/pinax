@@ -56,13 +56,13 @@ build: code
       --external:obsidian --external:electron --external:node:* --outfile=dist/main.js
 
 [group("build")]
-[doc("Copy the build into $OBSIDIAN_VAULT/.obsidian/plugins/pinax")]
+[doc("Copy the build into $OBSIDIAN_VAULT/.obsidian/plugins/pinakes")]
 [script("bash")]
 install-plugin: build
     set -euo pipefail
     [[ -n "{{ vault }}" ]] || { echo "export OBSIDIAN_VAULT=<vault>: see .envrc.example" >&2; exit 1; }
     [[ -d "{{ vault }}/.obsidian" ]] || { echo "OBSIDIAN_VAULT holds no .obsidian" >&2; exit 1; }
-    target="{{ vault }}/.obsidian/plugins/pinax"
+    target="{{ vault }}/.obsidian/plugins/pinakes"
     mkdir -p "$target"
     cp dist/main.js manifest.json "$target/"
     echo "installed: reload Obsidian"
